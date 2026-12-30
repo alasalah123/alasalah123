@@ -6,10 +6,10 @@ I build secure, maintainable web applications with **Java / Spring Boot** and **
 Currently open to **Junior Full-Stack / Java Developer** roles in Germany and Europe.
 
 ### 🛠 Tech stack
-**Backend:** Java · Spring Boot · Spring Security · Node.js · Express · REST APIs · Microservices
-**Frontend:** React · Angular · TypeScript · TanStack Query · Tailwind CSS
-**Data:** PostgreSQL · MySQL · MongoDB · Liquibase
-**DevOps:** Docker · Jenkins · SonarQube · Prometheus · Grafana · Git
+- **Backend:** Java · Spring Boot · Spring Security · Node.js · Express · REST APIs · Microservices
+- **Frontend:** React · Angular · TypeScript · TanStack Query · Tailwind CSS
+- **Data:** PostgreSQL · MySQL · MongoDB · Liquibase
+- **DevOps:** Docker · Jenkins · SonarQube · Prometheus · Grafana · Git
 
 ### 💼 Experience
 - **MachinesTalk (IoT Squared)**: built 5 modules of an HR platform (Spring Boot, React, PostgreSQL), 2026
